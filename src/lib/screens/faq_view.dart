@@ -356,7 +356,7 @@ class _FaqViewState extends State<FaqView> with SingleTickerProviderStateMixin {
         icon: Icons.code_rounded,
         title: 'Project JudgeGPT',
         subtitle: 'Related Research Project',
-        url: 'https://github.com/aloth/JudgeGPT',
+        url: 'https://aloth.github.io/JudgeGPT/',
       ),
     ];
 
@@ -506,12 +506,7 @@ class _FaqViewState extends State<FaqView> with SingleTickerProviderStateMixin {
             context,
             icon: Icons.privacy_tip_outlined,
             text: 'Privacy Policy',
-            // Pinned to this release's tag, not to main. A branch URL makes
-            // every installed build show the newest policy, including one
-            // describing behaviour that build does not have. Asked later which
-            // notice governed a shipped version, a tag can answer.
-            url:
-                'https://raw.githubusercontent.com/aloth/origin-lens/refs/tags/v1.4.1/privacy_policy.md',
+            url: 'https://aloth.github.io/origin-lens/privacy.html',
           ),
         ],
       ),

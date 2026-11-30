@@ -4,6 +4,12 @@ Origin Lens verifies image authenticity on device. It reads C2PA Content Credent
 
 This file records what changed in each release. Entries before 1.4.0 were written from the release notes published at the time.
 
+## 1.4.3 (unreleased)
+
+- App icon: adds a layered iOS 26 Icon Composer icon (`AppIcon.icon`) with native light, dark, tinted, and clear appearances alongside updated legacy icon assets.
+- Links: in-app Privacy Policy and Project JudgeGPT links point directly to the Origin Lens web privacy policy (`aloth.github.io/origin-lens/privacy.html`) and JudgeGPT landing page (`aloth.github.io/JudgeGPT/`).
+- Export compliance: declares `ITSAppUsesNonExemptEncryption = NO` in `Info.plist`.
+
 ## 1.4.2 - 2026-11-15
 
 First App Store release with the changes of 1.4.1: color-coded verdicts, signature validation with OpenSSL, the system photo picker for the Gallery button, EXIF details for every image that carries them, the Gemini card as an experimental AI opinion, a reverse image search prompt that names every service, and the "Cite Origin Lens" row in the Learn tab. See 1.4.1 below for details. App Store build 10 was built from commit d6ca5b3.
