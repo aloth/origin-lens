@@ -190,7 +190,7 @@ footer a{color:var(--teal);text-decoration:none}
   <details><summary>Why might an AI image not be detected?</summary><p>Most AI tools do not embed C2PA metadata yet. Taking a screenshot instead of downloading removes all metadata, social media platforms strip C2PA on upload, and many image editors remove it.</p></details>
   <details><summary>How do I test C2PA detection?</summary><p>Download an image from the public C2PA test files (github.com/c2pa-org/public-testfiles), save it to the Files app (not Photos), and open it in Origin Lens with "Select from Files". The result shows what the file's Content Credentials record. Some test files are deliberately broken, so a red result can be correct.</p></details>
   <details><summary>What leaves my device?</summary><p>Nothing during verification: C2PA and EXIF analysis run on your device. Three optional features use the network, and each asks first. The AI opinion sends the image to the Google Gemini API. Reverse image search sends the image, or its web address, to the services named in the prompt (imgbb and SerpAPI, or Google, Bing and Yandex directly). Fetching credentials held elsewhere contacts the host the image names, but does not send your image.</p></details>
-  <p class="note">Details: <a href="https://github.com/aloth/origin-lens/blob/main/privacy_policy.md">Privacy Policy</a></p>
+  <p class="note">Need help or want to report a bug? Email <a href="mailto:support@alexloth.com">support@alexloth.com</a> or open an issue on <a href="https://github.com/aloth/origin-lens/issues">GitHub</a>. Full details in the <a href="privacy.html">Privacy Policy</a>.</p>
 </section>
 
 <section class="cta">
@@ -202,7 +202,7 @@ footer a{color:var(--teal);text-decoration:none}
 <p class="paper">Research: <a href="https://doi.org/10.1145/3795513.3806658">WebSci Companion '26 (doi:10.1145/3795513.3806658)</a> · <a href="https://arxiv.org/abs/2602.03423">arXiv:2602.03423</a> · Open source (GPLv3)</p>
 
 <footer>
-  <p>Origin Lens by <a href="https://alexloth.com/">Alexander Loth</a> · <a href="https://github.com/aloth/origin-lens">GitHub</a> · <a href="https://mastodon.social/@xlth">Mastodon</a></p>
+  <p>Origin Lens by <a href="https://alexloth.com/">Alexander Loth</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:support@alexloth.com">Support</a> · <a href="https://github.com/aloth/origin-lens">GitHub</a> · <a href="https://mastodon.social/@xlth">Mastodon</a></p>
 </footer>
 
 </body>
