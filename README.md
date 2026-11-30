@@ -1,4 +1,4 @@
-# Origin Lens – Verify Image Authenticity with C2PA Content Credentials
+# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> Origin Lens – Verify Image Authenticity with C2PA Content Credentials
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/us/app/origin-lens/id6756628121)
 [![Platform](https://img.shields.io/badge/Platform-iOS_13+_|_iPadOS_13+-lightgrey?logo=apple)](https://apps.apple.com/us/app/origin-lens/id6756628121)
@@ -183,7 +183,7 @@ Nothing during verification: C2PA and EXIF analysis run on your device. Three op
 
 ## Open Source
 
-Origin Lens is open source software, licensed under the [GNU General Public License v3.0](LICENSE).
+Origin Lens is open source software, licensed under the [GNU General Public License v3.0](LICENSE). Project name and brand assets: [All Rights Reserved](docs/assets/LICENSE.md).
 
 **Want to contribute or build from source?** See the [Build Instructions](src/README.md) for development setup, architecture details, and contribution guidelines.
 

@@ -1,0 +1,13 @@
+<!-- Copyright (c) 2026 Alexander Loth. All Rights Reserved. See LICENSE.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="originlens-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#originlens-bg)"/>
+  <path d="M14 23V17C14 15.34 15.34 14 17 14H23M41 14H47C48.66 14 50 15.34 50 17V23M50 41V47C50 48.66 48.66 50 47 50H41M23 50H17C15.34 50 14 48.66 14 47V41" stroke="#ddd6fe" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="12.5" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="2.8"/>
+  <path d="M26.5 32.3L30.3 36L37.8 28.2" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

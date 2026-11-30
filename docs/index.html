@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://aloth.github.io/origin-lens/">
 <meta property="og:image" content="https://raw.githubusercontent.com/aloth/origin-lens/main/figures/origin-lens-image-verification-ai-detection-hero.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,6 +125,7 @@ h1 span{color:var(--teal)}
 .faq details{background:var(--card);border:1px solid #e8edf3;border-radius:12px;padding:14px 18px;margin-bottom:10px}
 .faq summary{font-weight:600;cursor:pointer}
 .faq details p{color:var(--muted);font-size:15px;margin-top:8px}
+.hero-logo{width:64px;height:64px;border-radius:16px;margin:0 auto 16px;display:block;box-shadow:0 10px 26px rgba(124,58,237,0.22)}
 footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:14px;border-top:1px solid #e8edf3}
 footer a{color:var(--teal);text-decoration:none}
 </style>
@@ -131,6 +133,7 @@ footer a{color:var(--teal);text-decoration:none}
 <body>
 
 <section class="hero">
+  <img src="assets/logo.svg" alt="Origin Lens logo" class="hero-logo" width="64" height="64">
   <div class="hero-badge">🔍 C2PA · EXIF · SynthID · On-device</div>
   <h1>Check where an image comes from.<br><span>See what it says about itself.</span></h1>
   <p>Origin Lens reads an image's C2PA Content Credentials, verifies their signature on your device, and opens every result with a color-coded verdict. EXIF metadata and the edit history are shown alongside. Yellow means there is nothing to verify, not that an image is fake.</p>
