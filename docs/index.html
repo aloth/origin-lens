@@ -3,15 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Origin Lens - C2PA Image Verification with Color-Coded Verdicts for iPhone & iPad</title>
-<meta name="description" content="Origin Lens shows what an image says about its own origin. Every check opens with a color-coded verdict from C2PA Content Credentials, verified on your iPhone or iPad, plus EXIF metadata and edit history. Free and open source.">
+<title>Origin Lens - C2PA Image Verification for iPhone &amp; iPad</title>
+<meta name="description" content="Verify image authenticity on device with C2PA Content Credentials, color-coded verdicts, EXIF metadata, and edit history. Free, open-source iOS &amp; iPadOS app.">
 <link rel="canonical" href="https://aloth.github.io/origin-lens/">
 <meta property="og:title" content="Origin Lens - See what an image says about itself">
 <meta property="og:description" content="A color-coded verdict for every image: Content Credentials verified on device, plus EXIF metadata and edit history. Free, open-source iOS app.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aloth.github.io/origin-lens/">
-<meta property="og:image" content="https://raw.githubusercontent.com/aloth/origin-lens/main/figures/origin-lens-image-verification-ai-detection-hero.png">
+<meta property="og:image" content="https://aloth.github.io/origin-lens/assets/social-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Origin Lens - See what an image says about itself">
+<meta name="twitter:description" content="Verify image authenticity on device with C2PA Content Credentials, color-coded verdicts, and EXIF metadata. Free, open-source iOS app.">
+<meta name="twitter:image" content="https://aloth.github.io/origin-lens/assets/social-preview.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <script type="application/ld+json">
 {
@@ -21,7 +24,7 @@
   "operatingSystem": "iOS",
   "applicationCategory": "https://schema.org/UtilitiesApplication",
   "author": { "@type": "Person", "name": "Alexander Loth", "url": "https://alexloth.com/" },
-  "image": "https://raw.githubusercontent.com/aloth/origin-lens/main/figures/origin-lens-image-verification-ai-detection-hero.png",
+  "image": "https://aloth.github.io/origin-lens/assets/social-preview.jpg",
   "description": "Origin Lens shows what an image says about its own origin. Every check opens with a color-coded verdict from C2PA Content Credentials, verified on your iPhone or iPad, plus EXIF metadata and edit history. Free and open source.",
   "softwareVersion": "1.4.2",
   "dateModified": "2026-11-15",
@@ -91,17 +94,23 @@
 }
 </script>
 <style>
-:root{--ink:#1a1a2e;--muted:#5a5a72;--teal:#2a9d8f;--bg:#f7f9fc;--card:#fff}
+:root{--ink:#1a1a2e;--muted:#5a5a72;--accent:#7c3aed;--accent-dark:#5b21b6;--bg:#f7f9fc;--card:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
 .wrap{max-width:900px;margin:0 auto;padding:0 24px}
-.hero{text-align:center;padding:80px 24px 40px}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:24px;border:1px solid #e2e8f0}
-h1{font-size:44px;line-height:1.15;margin-bottom:16px;letter-spacing:-1px}
-h1 span{color:var(--teal)}
-.hero p{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 28px}
-.app-store-btn img{height:54px}
-.hero-image{display:block;max-width:100%;margin:40px auto 0;border-radius:16px}
+.hero{text-align:center;padding:44px 24px 36px}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:16px;border:1px solid #e2e8f0}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.13;margin-bottom:14px;letter-spacing:-0.025em;max-width:780px;margin-left:auto;margin-right:auto}
+h1 span{color:var(--accent)}
+.hero p{font-size:clamp(16px,2.2vw,18.5px);color:var(--muted);max-width:640px;margin:0 auto 24px}
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.app-store-btn{display:inline-flex;align-items:center}
+.app-store-btn img{height:50px;display:block}
+.gh-btn{display:inline-flex;align-items:center;gap:8px;height:50px;padding:0 22px;border-radius:10px;background:#fff;color:var(--ink);border:1.5px solid #d4d4df;font-weight:700;font-size:15px;text-decoration:none;transition:border-color 0.15s,transform 0.15s}
+.gh-btn:hover{border-color:var(--accent);color:var(--accent-dark);transform:translateY(-1px)}
+.gh-btn svg{width:18px;height:18px;fill:currentColor}
+.hero-image{display:block;max-width:min(760px,100%);width:100%;height:auto;margin:28px auto 0}
+@media(max-width:600px){.hero{padding:32px 16px 28px}.hero-logo{width:56px;height:56px;margin-bottom:12px}.hero-badge{margin-bottom:12px}.hero-cta{gap:10px}.app-store-btn img{height:46px}.gh-btn{height:46px;padding:0 18px;font-size:14px}}
 .features{padding:40px 0}
 .features h2{text-align:center;font-size:32px;margin-bottom:8px}
 .subtitle{text-align:center;color:var(--muted);margin-bottom:40px}
@@ -112,7 +121,7 @@ h1 span{color:var(--teal)}
 .feature-card p{font-size:15px;color:var(--muted)}
 .cta{text-align:center;padding:60px 24px}
 .paper{text-align:center;padding:0 24px 40px;color:var(--muted);font-size:15px}
-.paper a{color:var(--teal)}
+.paper a{color:var(--accent)}
 .verdicts{padding:40px 0 20px}
 .verdicts h2,.faq h2{text-align:center;font-size:32px;margin-bottom:8px}
 .verdict-list{list-style:none;display:grid;gap:10px}
@@ -127,7 +136,7 @@ h1 span{color:var(--teal)}
 .faq details p{color:var(--muted);font-size:15px;margin-top:8px}
 .hero-logo{width:64px;height:64px;border-radius:16px;margin:0 auto 16px;display:block;box-shadow:0 10px 26px rgba(124,58,237,0.22)}
 footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:14px;border-top:1px solid #e8edf3}
-footer a{color:var(--teal);text-decoration:none}
+footer a{color:var(--accent);text-decoration:none}
 </style>
 </head>
 <body>
@@ -137,10 +146,16 @@ footer a{color:var(--teal);text-decoration:none}
   <div class="hero-badge">🔍 C2PA · EXIF · SynthID · On-device</div>
   <h1>Check where an image comes from.<br><span>See what it says about itself.</span></h1>
   <p>Origin Lens reads an image's C2PA Content Credentials, verifies their signature on your device, and opens every result with a color-coded verdict. EXIF metadata and the edit history are shown alongside. Yellow means there is nothing to verify, not that an image is fake.</p>
-  <a href="https://apps.apple.com/us/app/origin-lens/id6756628121" class="app-store-btn">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-  </a>
-  <img src="https://raw.githubusercontent.com/aloth/origin-lens/main/figures/origin-lens-image-verification-ai-detection-hero.png" alt="Origin Lens app verifying image authenticity and content provenance" class="hero-image" loading="eager">
+  <div class="hero-cta">
+    <a href="https://apps.apple.com/us/app/origin-lens/id6756628121" class="app-store-btn">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+    </a>
+    <a href="https://github.com/aloth/origin-lens" class="gh-btn">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      View on GitHub
+    </a>
+  </div>
+  <img src="assets/hero-devices.png" alt="Origin Lens on iPhone: Analyze Image, EXIF & C2PA verification results, and reverse image context warning" class="hero-image" width="1160" height="782" loading="eager">
 </section>
 
 <section class="verdicts wrap" id="verdicts">

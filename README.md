@@ -1,4 +1,4 @@
-# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> Origin Lens – Verify Image Authenticity with C2PA Content Credentials
+# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> Origin Lens - Verify Image Authenticity with C2PA Content Credentials
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/us/app/origin-lens/id6756628121)
 [![Platform](https://img.shields.io/badge/Platform-iOS_13+_|_iPadOS_13+-lightgrey?logo=apple)](https://apps.apple.com/us/app/origin-lens/id6756628121)
@@ -7,10 +7,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22303807.svg)](https://doi.org/10.5281/zenodo.22303807)
 
 <p align="center">
-  <img src="figures/origin-lens-c2pa-image-verification-privacy-ai-detection-wide.png" alt="Origin Lens — AI-powered image verification and content authenticity on mobile" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Origin Lens on iPhone: Analyze Image, EXIF & C2PA verification results, and reverse image context warning" width="760">
 </p>
 
-**Combat fake news and misinformation by verifying the authenticity of images with cryptographic provenance data.**
+**Combat fake news and misinformation by verifying the authenticity of images with cryptographic provenance data.** **[Project website](https://aloth.github.io/origin-lens/)** · **[Privacy Policy](https://aloth.github.io/origin-lens/privacy.html)**
 
 Origin Lens analyzes images for C2PA (Coalition for Content Provenance and Authenticity) Content Credentials, EXIF metadata and SynthID to detect AI-generated content, verify digital signatures, and reveal the complete edit history of any image. Core verification happens on your device. An optional reverse image search feature uses external services to help detect out-of-context images.
 
